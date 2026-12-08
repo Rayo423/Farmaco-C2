@@ -1,30 +1,18 @@
-# FarmacoMed — edición pública 2.0 · Guías explicativas
+# FarmacoMed 3.0 — Guías visuales y aminoglucósidos
 
-Biblioteca independiente de estudio de Farmacología II (clases 9–14). Material académico de síntesis y ejercicios; no es material oficial ni una guía clínica.
+Clases 9–14. Biblioteca independiente para estudio de Farmacología II, no guía clínica.
 
-## Contenido
+## Cambios
+- 189 fichas: 178 existentes (incluida la introducción de aminoglucósidos actualizada) y 11 nuevas para la tarea de clase 12. Énfasis selectivo en negrita de términos, fármacos y dianas, introducciones temáticas y siete comparaciones.
+- Figuras integradas, comentadas y ampliables; diagramas conceptuales de elaboración propia, no datos experimentales.
+- Tres artículos recomendados por el docente y dos referencias de apoyo. Diez preguntas adicionales con pauta, independientes de las evaluaciones originales.
+- Se mantienen las evaluaciones originales (354 ejercicios), identificadores, navegación, tarjetas, tablas, apuntes y clave de almacenamiento local.
 
-- 178 fichas, 354 ejercicios, flashcards, tablas, buscador y registro local de progreso.
-- Las referencias «d.» señalan diapositivas de las fuentes docentes consultadas, sin enlazarlas ni reproducir los documentos.
-- No se incluyen PDF docentes, capturas, figuras originales, transcripciones completas ni enlaces a dichos archivos.
-- 178 fichas reescritas en prosa explicativa, glosarios de apoyo, repaso rápido separado y retroalimentación ampliada en preguntas vinculadas a fichas. El alcance temático y banco evaluativo de la versión previa se mantienen; no es una revisión exhaustiva de guías clínicas. Las aclaraciones didácticas no se añaden como contenidos evaluables nuevos.
-- Las respuestas abiertas requieren autocorrección mediante pauta. El historial se guarda en el navegador; exporta respaldos si cambias de equipo, navegador o dirección web.
+## Uso
+Extrae todo el ZIP en una carpeta y abre index.html. No necesita conexión, salvo para consultar los artículos externos. Exporta un respaldo antes de reemplazar una edición. Para GitHub Pages, conserva la raíz del repositorio y copia todos los archivos de la edición pública, incluida assets/, .nojekyll, claves.js y edicion.js; realiza un único commit. No subas el ZIP.
 
-## Uso local
+## Límites
+No se realizó una revisión exhaustiva de todas las recomendaciones clínicas ni se modificaron las evaluaciones originales. Los índices y ejemplos de exposición son didácticos, no instrucciones de dosis. No se incluyen PDF originales.
 
-Extrae el ZIP y abre index.html.
-
-## Publicación en GitHub Pages
-
-1. Si ya tienes el repositorio público, actualiza sus archivos existentes. No cambies de dirección si quieres conservar el progreso local. Exporta un respaldo antes. Si no tienes repositorio, crea uno público.
-2. Sube únicamente los archivos de esta edición pública a la raíz: index.html, app.js, datos.js, estilos.css, README.md y, opcionalmente, .nojekyll. No subas el ZIP ni archivos de la edición privada.
-3. En Settings → Pages selecciona Deploy from a branch → main → / (root) → Save.
-4. Comparte la dirección que aparece en Pages.
-
-Si ya subiste material docente a un repositorio público, borrarlo en un commit no lo elimina del historial; utiliza un repositorio nuevo y retira el anterior según corresponda.
-
-## Fuentes y derechos
-
-Guías y ejercicios de síntesis elaborados a partir de material académico de referencia sobre farmacología antimicrobiana. Se mantienen referencias para trazabilidad académica. Los documentos y figuras originales pertenecen a sus respectivos titulares. No se concede licencia sobre materiales de terceros. Comprueba las condiciones de publicación aplicables antes de distribuir el contenido.
-
-La página solicita a los buscadores compatibles no indexar su contenido mediante una etiqueta robots. Esto no restringe el acceso público.
+## Edición pública
+Nueve esquemas de elaboración propia. No incluye imágenes ni presentaciones originales de terceros. Comprueba los derechos aplicables al material textual antes de redistribuirlo. Noindex no restringe acceso público.
