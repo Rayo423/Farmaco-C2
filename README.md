@@ -1,18 +1,17 @@
-# FarmacoMed 3.0 — Guías visuales y aminoglucósidos
+# FarmacoMed 4.0 — Revisión didáctica
 
-Clases 9–14. Biblioteca independiente para estudio de Farmacología II, no guía clínica.
+Clases 9–14. Material de estudio independiente; no constituye guía clínica.
 
 ## Cambios
-- 189 fichas: 178 existentes (incluida la introducción de aminoglucósidos actualizada) y 11 nuevas para la tarea de clase 12. Énfasis selectivo en negrita de términos, fármacos y dianas, introducciones temáticas y siete comparaciones.
-- Figuras integradas, comentadas y ampliables; diagramas conceptuales de elaboración propia, no datos experimentales.
-- Tres artículos recomendados por el docente y dos referencias de apoyo. Diez preguntas adicionales con pauta, independientes de las evaluaciones originales.
-- Se mantienen las evaluaciones originales (354 ejercicios), identificadores, navegación, tarjetas, tablas, apuntes y clave de almacenamiento local.
+- 129 alternativas y 72 verdadero/falso nuevos; mismo número de preguntas por clase. Letras equilibradas (diferencia máxima 1 por clase) y 6 V/6 F. Se mantienen pareados, casos y repaso de aminoglucósidos.
+- 72 puntos de examen con referencias por tema, 26 mapas conceptuales propios y 20 fichas complementarias. Se mantienen las explicaciones originales (con aclaraciones puntuales), figuras y tablas; listas selectivas y nuevos apartados con enumeraciones.
+- Revisadas las presentaciones por temas y páginas de referencia; se recuperan contenidos comprimidos (penetración, dianas, resistencia, farmacocinética, espectro y seguridad). No se certifica cotejo exhaustivo de cada detalle, cada figura o cada dato clínico.
+- El banco anterior no se mezcla con el nuevo. Se archivan los intentos activos v3 dentro del respaldo JSON (archivedExams), se conservan notas, tarjetas, lectura y notas históricas. El banco de errores nuevo no asocia viejas preguntas sustituidas a respuestas nuevas.
 
 ## Uso
-Extrae todo el ZIP en una carpeta y abre index.html. No necesita conexión, salvo para consultar los artículos externos. Exporta un respaldo antes de reemplazar una edición. Para GitHub Pages, conserva la raíz del repositorio y copia todos los archivos de la edición pública, incluida assets/, .nojekyll, claves.js y edicion.js; realiza un único commit. No subas el ZIP.
+Extrae el ZIP completo, abre index.html. Exporta respaldo antes de actualizar. Para GitHub Pages copia el contenido en raíz del repositorio, conservando assets/ y .nojekyll.
 
-## Límites
-No se realizó una revisión exhaustiva de todas las recomendaciones clínicas ni se modificaron las evaluaciones originales. Los índices y ejemplos de exposición son didácticos, no instrucciones de dosis. No se incluyen PDF originales.
+## Edición
+Contiene esquemas propios, no figuras docentes originales. Comprueba los derechos del texto antes de publicar.
 
-## Edición pública
-Nueve esquemas de elaboración propia. No incluye imágenes ni presentaciones originales de terceros. Comprueba los derechos aplicables al material textual antes de redistribuirlo. Noindex no restringe acceso público.
+No se incluyen los PDF originales. Noindex no limita el acceso público. Los ejemplos no constituyen instrucciones clínicas ni dosificación.
