@@ -1,1 +1,1 @@
-window.FARMACO_PERSONAL=false;
+window.FARMACO_PERSONAL=true;

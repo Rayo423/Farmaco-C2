@@ -1,4 +1,4 @@
-# FarmacoMed 4.0 — Revisión didáctica
+# FarmacoMed 4.1 — Certamen recuperativo
 
 Clases 9–14. Material de estudio independiente; no constituye guía clínica.
 
@@ -12,6 +12,12 @@ Clases 9–14. Material de estudio independiente; no constituye guía clínica.
 Extrae el ZIP completo, abre index.html. Exporta respaldo antes de actualizar. Para GitHub Pages copia el contenido en raíz del repositorio, conservando assets/ y .nojekyll.
 
 ## Edición
-Contiene esquemas propios, no figuras docentes originales. Comprueba los derechos del texto antes de publicar.
+Contiene figuras docentes seleccionadas para estudio personal; verificar derechos de redistribución.
 
 No se incluyen los PDF originales. Noindex no limita el acceso público. Los ejemplos no constituyen instrucciones clínicas ni dosificación.
+
+## Novedades 4.1
+- Portada académica: Farmacología II · Certamen recuperativo.
+- Certamen mixto: cualquier combinación de clases 9–14, 59 ítems si hay dos o más (22 alternativas, 12 V/F, 16 pareados, 3 casos completos de 3 preguntas). Si se selecciona una clase, conserva el tamaño de su evaluación. Las clases seleccionadas difieren como máximo en un ítem; el puntaje puede variar por desarrollo.
+- Selección aleatoria sin duplicados, 6 V/6 F, letras equilibradas, clases de origen visibles al corregir. Modo aprendizaje y certamen; autocorrección manual de justificaciones y desarrollo. Historial mixto y progreso independientes; los respaldos incluyen ambos.
+- No se altera el banco 4.0 ni se migran los intentos individuales.
