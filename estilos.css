@@ -23,3 +23,12 @@ span.ref{display:inline-block;cursor:default;text-decoration:none;pointer-events
 
 /* v4.1 · mixed exam configuration */
 .mix-wrap{max-width:1080px}.mix-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.mix-class{display:flex;align-items:flex-start;gap:12px;padding:15px;border:1px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer;min-width:0}.mix-class:has(input:checked){background:var(--soft);border-color:var(--accent)}.mix-class input{margin:5px 0 0;accent-color:var(--accent);width:17px;height:17px;flex:none}.mix-class small{display:block;color:var(--muted);font-size:13px;line-height:1.35}.mix-allocation{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.mix-allocation span{border:1px solid var(--line);border-radius:8px;padding:7px 12px;background:var(--soft)}.hero .actions a{white-space:normal}.top nav{flex-wrap:wrap;gap:8px 16px}@media(max-width:650px){.mix-grid{grid-template-columns:1fr}.mix-class{padding:12px}.mix-wrap .panel{padding:20px 16px}.top nav{gap:5px 12px}}
+
+/* Lectura progresiva — solo guía */
+.reading-group{margin:1.65rem 0 1.85rem}.reading-group h3{font-size:1.27rem;line-height:1.35;margin:0 0 .8rem;color:var(--ink)}
+.reading-group .reading-lead{font-size:1.04rem;line-height:1.72;font-weight:500;margin:.6rem 0 1rem}
+.reading-paragraph{scroll-margin-top:105px;margin:.8rem 0 1.12rem;line-height:1.72}
+.reading-paragraph p{margin:.65rem 0;line-height:1.72}.reading-paragraph ul{padding-left:1.55rem;margin:.65rem 0 .85rem}.reading-paragraph li{margin:.43rem 0}
+.reading-ref{font-size:.83rem;margin:.4rem 0!important}
+#puntos .exam-points{margin:0;border:0;background:transparent;padding:0}#puntos .exam-points h3{margin:1.25rem 0 .6rem}#puntos .exam-points li{line-height:1.65;margin:.55rem 0}
+@media print{.reading-paragraph{break-inside:auto}.reading-group h3{break-after:avoid}#puntos .exam-points>div{break-inside:auto}}
