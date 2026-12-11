@@ -1,0 +1,3 @@
+Actualización de la tabla de antimicrobianos para FarmacoMed v4.2.
+Copiar la carpeta antimicrobianos sobre la existente, reemplazando index.html.
+No modifica guías, flashcards ni evaluaciones. El nuevo PDF está incorporado dentro de index.html.
